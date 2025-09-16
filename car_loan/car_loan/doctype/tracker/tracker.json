@@ -1,0 +1,233 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{###}",
+ "creation": "2025-05-09 01:13:49.180602",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "uno",
+  "age",
+  "loan_no",
+  "pos",
+  "make",
+  "tenure",
+  "date",
+  "assigned_to",
+  "is_admin",
+  "contact_type",
+  "remarks",
+  "attach",
+  "column_break_zlga",
+  "regn",
+  "cm_name",
+  "regn_no",
+  "disbus_date",
+  "policy_no",
+  "fast_tag",
+  "permanent_address",
+  "url",
+  "contact_no",
+  "amount",
+  "section_break_uzgn",
+  "police_trace"
+ ],
+ "fields": [
+  {
+   "fieldname": "uno",
+   "fieldtype": "Link",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "URN ",
+   "options": "Customer Information",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "uno.age",
+   "fieldname": "age",
+   "fieldtype": "Data",
+   "in_preview": 1,
+   "label": "Age"
+  },
+  {
+   "fetch_from": "uno.loan_no",
+   "fieldname": "loan_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Loan no"
+  },
+  {
+   "fetch_from": "uno.pos",
+   "fieldname": "pos",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Pos"
+  },
+  {
+   "fetch_from": "uno.make",
+   "fieldname": "make",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Make"
+  },
+  {
+   "fetch_from": "uno.tenure",
+   "fieldname": "tenure",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Tenure"
+  },
+  {
+   "fetch_from": "uno.fast_tag",
+   "fieldname": "fast_tag",
+   "fieldtype": "Data",
+   "label": "Pan No"
+  },
+  {
+   "fieldname": "column_break_zlga",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "uno.regn",
+   "fieldname": "regn",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Regn"
+  },
+  {
+   "fetch_from": "uno.cm_name",
+   "fieldname": "cm_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "CM Name"
+  },
+  {
+   "fetch_from": "uno.regn_no",
+   "fieldname": "regn_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Regn No"
+  },
+  {
+   "fetch_from": "uno.disbus__dt",
+   "fieldname": "disbus_date",
+   "fieldtype": "Data",
+   "label": "Disbus Date"
+  },
+  {
+   "fetch_from": "uno.policy_no",
+   "fieldname": "policy_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Contact No"
+  },
+  {
+   "fetch_from": "uno.permanent_address",
+   "fieldname": "permanent_address",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Permanent Address"
+  },
+  {
+   "fetch_from": "uno.dt",
+   "fieldname": "date",
+   "fieldtype": "Data",
+   "label": "Date"
+  },
+  {
+   "fieldname": "section_break_uzgn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "police_trace",
+   "fieldtype": "Geolocation",
+   "label": "Police Trace"
+  },
+  {
+   "depends_on": "eval:doc.is_admin == 1\r\n",
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assigned To ",
+   "link_filters": "[[\"User\",\"role_profile_name\",\"=\",\"User\"]]",
+   "options": "User"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_admin",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Admin?",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attach",
+   "fieldtype": "Attach",
+   "label": "Attach"
+  },
+  {
+   "fieldname": "contact_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Contact Type",
+   "options": "Contact Type Master"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "url",
+   "fieldtype": "Data",
+   "label": "URL"
+  },
+  {
+   "fieldname": "contact_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Contact No"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "non_negative": 1,
+   "precision": "2"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-29 15:14:01.691859",
+ "modified_by": "Administrator",
+ "module": "Car Loan",
+ "name": "Tracker",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

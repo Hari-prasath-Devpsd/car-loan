@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-08-26 18:38:00.277309",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-08-26 18:38:00.277309",
+ "modified_by": "Administrator",
+ "module": "Car Loan",
+ "name": "tracker-viewer",
+ "owner": "Administrator",
+ "page_name": "tracker-viewer",
+ "roles": [
+  {
+   "role": "admin"
+  },
+  {
+   "role": "Administrator"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Tracker Viewer"
+}

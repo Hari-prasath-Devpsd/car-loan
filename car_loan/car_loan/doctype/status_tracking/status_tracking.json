@@ -1,0 +1,226 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{urn}",
+ "creation": "2025-07-28 14:24:30.812658",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ioxz",
+  "executive_name",
+  "uno",
+  "column_break_laqb",
+  "status",
+  "visited_category",
+  "urn_details_section",
+  "regn",
+  "loan_no",
+  "cm_name",
+  "make",
+  "age",
+  "date",
+  "urn",
+  "column_break_hyqh",
+  "contact_no",
+  "pan_no",
+  "regn_no",
+  "disbus_dt",
+  "tenure",
+  "address",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ioxz",
+   "fieldtype": "Section Break",
+   "label": "URN Status"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "status",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Status Master"
+  },
+  {
+   "fieldname": "executive_name",
+   "fieldtype": "Link",
+   "label": "Executive Name",
+   "link_filters": "[[\"User\",\"role_profile_name\",\"=\",\"User\"]]",
+   "options": "User"
+  },
+  {
+   "fieldname": "column_break_laqb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "visited_category",
+   "fieldtype": "Link",
+   "label": "Visited Category",
+   "options": "Contact Type Master"
+  },
+  {
+   "fieldname": "uno",
+   "fieldtype": "Link",
+   "label": "URN",
+   "options": "Customer Information",
+   "unique": 1
+  },
+  {
+   "fieldname": "urn_details_section",
+   "fieldtype": "Section Break",
+   "label": "URN Details"
+  },
+  {
+   "fetch_from": "uno.regn",
+   "fieldname": "regn",
+   "fieldtype": "Data",
+   "label": "Regn"
+  },
+  {
+   "fetch_from": "uno.loan_no",
+   "fieldname": "loan_no",
+   "fieldtype": "Data",
+   "label": "Loan No"
+  },
+  {
+   "fetch_from": "uno.cm_name",
+   "fieldname": "cm_name",
+   "fieldtype": "Data",
+   "label": "CM Name"
+  },
+  {
+   "fetch_from": "uno.make",
+   "fieldname": "make",
+   "fieldtype": "Data",
+   "label": "Make"
+  },
+  {
+   "fetch_from": "uno.age",
+   "fieldname": "age",
+   "fieldtype": "Data",
+   "label": "Age"
+  },
+  {
+   "fetch_from": "uno.dt",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "column_break_hyqh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "uno.policy_no",
+   "fieldname": "contact_no",
+   "fieldtype": "Data",
+   "label": "Contact No"
+  },
+  {
+   "fetch_from": "uno.fast_tag",
+   "fieldname": "pan_no",
+   "fieldtype": "Data",
+   "label": "Pan No"
+  },
+  {
+   "fetch_from": "uno.regn_no",
+   "fieldname": "regn_no",
+   "fieldtype": "Data",
+   "label": "Regn No"
+  },
+  {
+   "fetch_from": "uno.disbus__dt",
+   "fieldname": "disbus_dt",
+   "fieldtype": "Data",
+   "label": "Disbus dt"
+  },
+  {
+   "fetch_from": "uno.tenure",
+   "fieldname": "tenure",
+   "fieldtype": "Data",
+   "label": "Tenure"
+  },
+  {
+   "fetch_from": "uno.permanent_address",
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Permanent Address"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Status Tracking",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "uno.urn_our_indication",
+   "fieldname": "urn",
+   "fieldtype": "Data",
+   "label": "urn"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-29 15:20:06.949533",
+ "modified_by": "Administrator",
+ "module": "Car Loan",
+ "name": "Status Tracking",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [
+  {
+   "color": "Blue",
+   "title": "Asset Seen"
+  },
+  {
+   "color": "Cyan",
+   "title": "Asset Not Seen"
+  },
+  {
+   "color": "Gray",
+   "title": "Met 3rd Party"
+  },
+  {
+   "color": "Green",
+   "title": "Met Customer"
+  },
+  {
+   "color": "Pink",
+   "title": "Workable"
+  },
+  {
+   "color": "Purple",
+   "title": "Non-Workable"
+  },
+  {
+   "color": "Red",
+   "title": "Add Non Traceable"
+  }
+ ],
+ "track_changes": 1
+}

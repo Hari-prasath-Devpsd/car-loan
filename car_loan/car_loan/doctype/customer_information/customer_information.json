@@ -1,0 +1,135 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{###}",
+ "creation": "2025-05-07 17:42:30.486977",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "urn_our_indication",
+  "regn",
+  "loan_no",
+  "cm_name",
+  "make",
+  "pos",
+  "age",
+  "dt",
+  "column_break_iurr",
+  "policy_no",
+  "fast_tag",
+  "regn_no",
+  "disbus__dt",
+  "tenure",
+  "permanent_address"
+ ],
+ "fields": [
+  {
+   "fieldname": "urn_our_indication",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "URN",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "regn",
+   "fieldtype": "Data",
+   "label": "Regn"
+  },
+  {
+   "fieldname": "loan_no",
+   "fieldtype": "Data",
+   "label": "Loan no"
+  },
+  {
+   "fieldname": "cm_name",
+   "fieldtype": "Data",
+   "label": "CM Name"
+  },
+  {
+   "fieldname": "pos",
+   "fieldtype": "Data",
+   "label": "Pos"
+  },
+  {
+   "fieldname": "regn_no",
+   "fieldtype": "Data",
+   "label": "regn no"
+  },
+  {
+   "fieldname": "column_break_iurr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "make",
+   "fieldtype": "Data",
+   "label": "Make"
+  },
+  {
+   "fieldname": "disbus__dt",
+   "fieldtype": "Data",
+   "label": "Disbus  dt"
+  },
+  {
+   "fieldname": "tenure",
+   "fieldtype": "Data",
+   "label": "Tenure"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Data",
+   "label": "Age"
+  },
+  {
+   "fieldname": "policy_no",
+   "fieldtype": "Data",
+   "label": "Contact No"
+  },
+  {
+   "fieldname": "permanent_address",
+   "fieldtype": "Small Text",
+   "label": "Permanent Address"
+  },
+  {
+   "fieldname": "fast_tag",
+   "fieldtype": "Data",
+   "label": "Pan No"
+  },
+  {
+   "fieldname": "dt",
+   "fieldtype": "Date",
+   "label": "Date"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-22 16:26:16.313771",
+ "modified_by": "Administrator",
+ "module": "Car Loan",
+ "name": "Customer Information",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "urn_our_indication",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "urn_our_indication"
+}
